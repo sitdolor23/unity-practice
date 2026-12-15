@@ -3,6 +3,7 @@ using UnityEngine;
 public class PuzzleStation : MonoBehaviour
 {
     [SerializeField] private Color solvedColor = Color.green;
+    [SerializeField] private PuzzleWindow window;
 
     private TaskTracker tracker;
     private SpriteRenderer spriteRenderer;
@@ -17,9 +18,14 @@ public class PuzzleStation : MonoBehaviour
     public void Interact()
     {
         if (isSolved) return;
+        window.Open(this);
+    }
 
+    public void MarkSolved()
+    {
         isSolved = true;
         spriteRenderer.color = solvedColor;
         tracker.AddTask();
     }
+
 }

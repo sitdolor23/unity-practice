@@ -16,6 +16,6 @@ public class TaskTracker : MonoBehaviour
     {
         TasksDone++;
         Changed?.Invoke();
-        if (TasksDone >= tasksNeeded) Unlocked?.Invoke();
+        if (TasksDone == tasksNeeded) Unlocked?.Invoke();
     }
 }
