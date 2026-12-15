@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 747180425507746424}
   - component: {fileID: 8697101451844426033}
   m_Layer: 0
-  m_Name: Puzzle1
+  m_Name: Puzzle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

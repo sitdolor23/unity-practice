@@ -17,7 +17,7 @@ public class PlayerInteractions : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.TryGetComponent(out PuzzleStation station)) nearbyStation = station;   
+        if (collision.TryGetComponent(out PuzzleStation station)) nearbyStation = station;
     }
 
     private void OnTriggerExit2D(Collider2D collision)
