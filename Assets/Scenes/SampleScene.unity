@@ -492,6 +492,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98c5af467cd848440aa9feca9bc3701a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleWindow
+  movement: {fileID: 0}
 --- !u!4 &342787169 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6075224331167544781, guid: bfa29fabdb6ce334ea8b431f0e193ae4, type: 3}
@@ -1961,7 +1962,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1916684646
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2033,6 +2034,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98c5af467cd848440aa9feca9bc3701a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleWindow
+  movement: {fileID: 2131404427}
 --- !u!4 &1924306035 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2154358198270727993, guid: db5d5c5084519f741b300dd47c8a52dd, type: 3}
@@ -2065,6 +2067,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf8884985e57c3c4ba7d533cad1b3a34, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractions
+--- !u!114 &2131404427 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 481400321967359093, guid: c3600ea05006b9e439bd57ae2c5b97b6, type: 3}
+  m_PrefabInstance: {fileID: 6227858801122423431}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2131404420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 190e701a080d59349a8d8fd479e4d3cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
 --- !u!1001 &6227858801122423431
 PrefabInstance:
   m_ObjectHideFlags: 0

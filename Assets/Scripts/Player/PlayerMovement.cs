@@ -13,6 +13,7 @@ public class PlayerMovement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
     }
 
+  
     private void Update()
     {
         movement = Vector2.zero;
